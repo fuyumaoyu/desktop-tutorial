@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="scoreboard" aria-label="Game status">
+        <div>
+          <p class="eyebrow">Snake Game</p>
+          <h1>Classic Snake</h1>
+        </div>
+        <div class="stats">
+          <div>
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span>Best</span>
+            <strong id="bestScore">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="board-wrap" aria-label="Snake game board">
+        <canvas id="gameBoard" width="480" height="480" aria-label="Snake board"></canvas>
+        <div id="overlay" class="overlay">
+          <h2>Ready?</h2>
+          <p>Use arrow keys or WASD to move. Press Space to pause.</p>
+          <button id="startButton" type="button">Start Game</button>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Game controls">
+        <button id="pauseButton" type="button">Pause</button>
+        <button id="restartButton" type="button">Restart</button>
+      </section>
+
+      <section class="touch-pad" aria-label="Touch controls">
+        <button class="touch empty" type="button" aria-hidden="true" tabindex="-1"></button>
+        <button class="touch" type="button" data-direction="up" aria-label="Move up">Up</button>
+        <button class="touch empty" type="button" aria-hidden="true" tabindex="-1"></button>
+        <button class="touch" type="button" data-direction="left" aria-label="Move left">Left</button>
+        <button class="touch" type="button" data-direction="down" aria-label="Move down">Down</button>
+        <button class="touch" type="button" data-direction="right" aria-label="Move right">Right</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

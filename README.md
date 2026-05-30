@@ -1,5 +1,14 @@
-# Welcome to GitHub Desktop!
+# Snake Game
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+A simple browser-based Snake game built with HTML, CSS, and JavaScript.
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+## How to play
+
+Open `index.html` in a browser.
+
+- Move with arrow keys or WASD.
+- Press Space to pause or resume.
+- Eat the red food to grow and score points.
+- Avoid the wall and your own tail.
+
+The best score is saved in the browser with `localStorage`.
